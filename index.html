@@ -27,19 +27,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!--
-    ============================================================
-    CTA LINKS — PLACEHOLDERS (swap these two URLs later)
-    Put your GoHighLevel calendar or form links here.
-    trialUrl and bookUrl are placeholders only (mailto / #book).
-    They are not live booking or trial forms yet.
-    ============================================================
+    CTA links — both go to the request form on the Donneshia Legacy AI
+    sales page (section id="contact", which wraps form id="trial-form").
   -->
   <script>
     const CTA = {
-      // PLACEHOLDER: replace with your GoHighLevel trial form / survey URL
-      trialUrl: "mailto:?subject=Start%20my%20free%207-day%20missed-call%20text-back%20trial&body=Hi%20Donneshia%2C%0A%0AI%27d%20like%20to%20start%20a%20free%207-day%20missed-call%20text-back%20trial.%0A%0ABusiness%20name%3A%0ACity%3A%0APhone%3A%0A",
-      // PLACEHOLDER: replace with your GoHighLevel calendar URL
-      bookUrl: "#book"
+      trialUrl: "https://donneshia42.github.io/missed-call-text-back/#contact",
+      bookUrl: "https://donneshia42.github.io/missed-call-text-back/#contact"
     };
   </script>
 
@@ -357,6 +351,7 @@
     }
     #book h2 { font-family: var(--serif); color: var(--navy-deep); font-size: 1.3rem; margin-bottom: 6px; }
     #book p { color: var(--muted); }
+    #book a { color: var(--navy); font-weight: 700; }
 
     footer {
       border-top: 1px solid var(--line);
@@ -434,8 +429,8 @@
         <p class="breakdown" id="breakdown"></p>
 
         <div class="cta">
-          <a class="btn btn-primary" id="ctaTrial" href="#">Start my free 7-day missed-call text-back trial</a>
-          <a class="btn btn-secondary" id="ctaBook" href="#book">Book a free call</a>
+          <a class="btn btn-primary" id="ctaTrial" href="https://donneshia42.github.io/missed-call-text-back/#contact">Start my free 7-day missed-call text-back trial</a>
+          <a class="btn btn-secondary" id="ctaBook" href="https://donneshia42.github.io/missed-call-text-back/#contact">Book a free call</a>
           <p class="cta-note">Missed-call text-back replies instantly by text when you can’t pick up — so the caller books with you instead of the next name on the list.</p>
         </div>
       </div>
@@ -459,13 +454,9 @@
       </article>
     </section>
 
-    <!--
-      PLACEHOLDER booking target: CTA.bookUrl currently points here (#book)
-      until a GoHighLevel calendar URL is set in the CTA constant at the top of this file.
-    -->
     <aside id="book">
       <h2>Book a free call</h2>
-      <p>Prefer to talk first? Use the trial button above to reach Donneshia Marrs at Donneshia Legacy AI, and we’ll set up a short call. A live calendar link will be connected here once it’s ready.</p>
+      <p>Request a free call through the form on the <a href="https://donneshia42.github.io/missed-call-text-back/#contact">Donneshia Legacy AI</a> page. Tell us about your business, and we’ll follow up.</p>
     </aside>
 
     <footer>

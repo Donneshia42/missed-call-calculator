@@ -16,14 +16,14 @@ Dollars lost per year = monthly × 12
 
 This is an estimate, not a guarantee of results.
 
-## CTA placeholders
+## CTA links
 
-The trial and booking links are **placeholders**. Both live in one `CTA` constant near the top of `index.html` (in the `<head>`):
+Both buttons are set in one `CTA` constant near the top of `index.html` (in the `<head>`):
 
-- `CTA.trialUrl` — currently a `mailto:` placeholder
-- `CTA.bookUrl` — currently `#book`
+- `CTA.trialUrl` — https://donneshia42.github.io/missed-call-text-back/#contact
+- `CTA.bookUrl` — https://donneshia42.github.io/missed-call-text-back/#contact
 
-Swap those two values for GoHighLevel calendar or form URLs when they are ready. Do not leave the placeholders in place once real links exist.
+Those URLs open the request form on the Donneshia Legacy AI sales page (`#contact` section, which wraps `form#trial-form`).
 
 ## Hosting
 

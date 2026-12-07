@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Missed Call Money Calculator | Donneshia Legacy AI</title>
+  <meta name="description" content="Find out how much missed calls are costing your business each month. Most callers who hit voicemail call a competitor. Instant missed-call text-back from Donneshia Legacy AI keeps the job yours.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://donneshia42.github.io/missed-call-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Donneshia Legacy AI">
+  <meta property="og:title" content="Missed Call Money Calculator">
+  <meta property="og:description" content="Enter your missed calls, job value, and close rate. See the dollars walking out the door each month — and how instant text-back can stop the leak.">
+  <meta property="og:url" content="https://donneshia42.github.io/missed-call-calculator/">
+  <meta property="og:image" content="https://donneshia42.github.io/missed-call-calculator/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Missed Call Money Calculator from Donneshia Legacy AI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Missed Call Money Calculator">
+  <meta name="twitter:description" content="See how much missed calls cost your business each month. Instant text-back keeps the job yours.">
+  <meta name="twitter:image" content="https://donneshia42.github.io/missed-call-calculator/og-image.png">
+  <meta name="theme-color" content="#1b365d">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!--
+    ============================================================
+    CTA LINKS — PLACEHOLDERS (swap these two URLs later)
+    Put your GoHighLevel calendar or form links here.
+    trialUrl and bookUrl are placeholders only (mailto / #book).
+    They are not live booking or trial forms yet.
+    ============================================================
+  -->
+  <script>
+    const CTA = {
+      // PLACEHOLDER: replace with your GoHighLevel trial form / survey URL
+      trialUrl: "mailto:?subject=Start%20my%20free%207-day%20missed-call%20text-back%20trial&body=Hi%20Donneshia%2C%0A%0AI%27d%20like%20to%20start%20a%20free%207-day%20missed-call%20text-back%20trial.%0A%0ABusiness%20name%3A%0ACity%3A%0APhone%3A%0A",
+      // PLACEHOLDER: replace with your GoHighLevel calendar URL
+      bookUrl: "#book"
+    };
+  </script>
+
+  <style>
+    :root {
+      --navy: #1b365d;
+      --navy-deep: #0e1c33;
+      --navy-mid: #254675;
+      --gold: #c4a35a;
+      --gold-soft: #e8d7a8;
+      --gold-hover: #b8933f;
+      --paper: #f7f4ef;
+      --paper-2: #efe9df;
+      --ink: #1c1a17;
+      --muted: #5c574f;
+      --line: #d9d0c3;
+      --white: #ffffff;
+      --shadow: 0 18px 40px rgba(14, 28, 51, 0.12);
+      --radius: 20px;
+      --sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+      --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 17px;
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(900px 420px at 10% -10%, rgba(196, 163, 90, 0.16), transparent 60%),
+        radial-gradient(700px 380px at 100% 0%, rgba(27, 54, 93, 0.08), transparent 55%);
+      z-index: 0;
+    }
+    .wrap {
+      position: relative;
+      z-index: 1;
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 0 8px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+    .mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--navy);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-family: var(--serif);
+      font-weight: 700;
+      font-size: 18px;
+      flex: none;
+    }
+    .brand-name { font-size: 15px; line-height: 1.2; }
+    .brand-name span { display: block; font-weight: 500; color: var(--muted); font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; }
+    .header-note {
+      font-size: 13px;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .hero { padding: 28px 0 8px; max-width: 720px; }
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--navy);
+      background: var(--gold-soft);
+      border-radius: 999px;
+      padding: 5px 12px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 5.4vw, 3.35rem);
+      font-weight: 700;
+      line-height: 1.12;
+      color: var(--navy-deep);
+      letter-spacing: -0.02em;
+    }
+    .lede {
+      margin-top: 14px;
+      font-size: clamp(1.05rem, 2.2vw, 1.2rem);
+      color: var(--muted);
+      max-width: 40rem;
+    }
+
+    .panel {
+      margin: 28px 0 40px;
+      display: grid;
+      grid-template-columns: 1fr;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .inputs { padding: 24px 20px 20px; }
+    .inputs h2 {
+      font-family: var(--serif);
+      font-size: 1.35rem;
+      color: var(--navy-deep);
+      margin-bottom: 4px;
+    }
+    .inputs .hint { color: var(--muted); font-size: 0.95rem; margin-bottom: 20px; }
+
+    .field { margin-bottom: 18px; }
+    .field:last-of-type { margin-bottom: 0; }
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .control {
+      display: flex;
+      align-items: stretch;
+      border: 1.5px solid var(--line);
+      border-radius: 12px;
+      background: var(--paper);
+      overflow: hidden;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .control:focus-within {
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px rgba(27, 54, 93, 0.15);
+      background: var(--white);
+    }
+    .affix {
+      display: grid;
+      place-items: center;
+      min-width: 44px;
+      padding: 0 10px;
+      color: var(--muted);
+      font-weight: 600;
+      background: var(--paper-2);
+      border-right: 1px solid var(--line);
+    }
+    .affix.right {
+      border-right: 0;
+      border-left: 1px solid var(--line);
+    }
+    input[type="number"] {
+      flex: 1;
+      width: 100%;
+      border: 0;
+      background: transparent;
+      font: inherit;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--ink);
+      padding: 12px 14px;
+      outline: none;
+      -moz-appearance: textfield;
+    }
+    input[type="number"]::-webkit-outer-spin-button,
+    input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+
+    .result {
+      background: linear-gradient(165deg, var(--navy-mid) 0%, var(--navy-deep) 70%);
+      color: var(--white);
+      padding: 28px 22px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .result-kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      margin-bottom: 8px;
+    }
+    .lost-month {
+      font-family: var(--serif);
+      font-size: clamp(2.6rem, 8vw, 3.6rem);
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      color: var(--gold-soft);
+    }
+    .lost-month em {
+      font-style: normal;
+      font-size: 0.42em;
+      letter-spacing: 0;
+      color: rgba(255,255,255,0.78);
+      margin-left: 6px;
+      font-family: var(--sans);
+      font-weight: 600;
+    }
+    .lost-year {
+      margin-top: 10px;
+      font-size: 1.15rem;
+      font-weight: 600;
+    }
+    .lost-year strong { color: var(--gold-soft); }
+    .breakdown {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(232, 215, 168, 0.25);
+      font-size: 0.9rem;
+      color: rgba(247, 244, 239, 0.78);
+      line-height: 1.45;
+    }
+    .breakdown code {
+      font-family: var(--sans);
+      font-size: 0.86rem;
+      color: var(--gold-soft);
+      background: rgba(0,0,0,0.18);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+
+    .cta {
+      margin-top: 22px;
+      display: grid;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-weight: 700;
+      font-size: 1.02rem;
+      line-height: 1.25;
+      transition: transform 0.12s ease, background 0.12s ease, color 0.12s ease, border-color 0.12s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary {
+      background: var(--gold);
+      color: var(--navy-deep);
+    }
+    .btn-primary:hover { background: var(--gold-soft); }
+    .btn-secondary {
+      background: transparent;
+      color: var(--white);
+      border: 1.5px solid rgba(232, 215, 168, 0.45);
+    }
+    .btn-secondary:hover {
+      border-color: var(--gold-soft);
+      color: var(--gold-soft);
+    }
+    .cta-note {
+      font-size: 0.88rem;
+      color: rgba(247, 244, 239, 0.75);
+    }
+
+    .steps {
+      display: grid;
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+    .step {
+      background: rgba(255,255,255,0.7);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px 18px;
+    }
+    .step-num {
+      font-family: var(--serif);
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 1.4rem;
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .step h3 {
+      font-size: 1.05rem;
+      color: var(--navy-deep);
+      margin-bottom: 6px;
+    }
+    .step p { color: var(--muted); font-size: 0.98rem; }
+
+    #book {
+      background: var(--white);
+      border: 1px dashed var(--line);
+      border-radius: 16px;
+      padding: 20px 18px;
+      margin-bottom: 40px;
+    }
+    #book h2 { font-family: var(--serif); color: var(--navy-deep); font-size: 1.3rem; margin-bottom: 6px; }
+    #book p { color: var(--muted); }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 22px 0 40px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    footer strong { color: var(--navy); }
+    .fine { margin-top: 10px; max-width: 48rem; }
+
+    @media (min-width: 840px) {
+      .panel { grid-template-columns: 1.05fr 0.95fr; }
+      .inputs { padding: 36px 32px; }
+      .result { padding: 40px 36px; }
+      .steps { grid-template-columns: repeat(3, 1fr); gap: 18px; }
+      header { padding-top: 28px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#top" id="top">
+        <span class="mark" aria-hidden="true">D</span>
+        <span class="brand-name">Donneshia Legacy AI<span>Missed-call text-back</span></span>
+      </a>
+      <p class="header-note">For local business owners</p>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">Free calculator</p>
+      <h1>How much are missed calls costing you?</h1>
+      <p class="lede">Most callers who hit voicemail don’t leave a message. They hang up and call a competitor. See what that silence is worth — then stop the leak with a text that goes out in seconds.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="calc-title">
+      <div class="inputs">
+        <h2 id="calc-title">Your numbers</h2>
+        <p class="hint">Start with the defaults, or plug in what you know. The total updates as you type.</p>
+
+        <div class="field">
+          <label for="missed">Missed calls per week</label>
+          <div class="control">
+            <input id="missed" name="missed" type="number" inputmode="decimal" min="0" max="10000" step="1" value="10" required>
+            <span class="affix right">/ wk</span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="jobValue">Average job or customer value</label>
+          <div class="control">
+            <span class="affix">$</span>
+            <input id="jobValue" name="jobValue" type="number" inputmode="decimal" min="0" max="10000000" step="1" value="250" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="closeRate">Close rate</label>
+          <div class="control">
+            <input id="closeRate" name="closeRate" type="number" inputmode="decimal" min="0" max="100" step="1" value="30" required>
+            <span class="affix right">%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="result" aria-live="polite">
+        <p class="result-kicker">Estimated dollars lost</p>
+        <p class="lost-month" id="lostMonth">$3,248<em>/ month</em></p>
+        <p class="lost-year">That’s <strong id="lostYear">$38,970</strong> a year.</p>
+        <p class="breakdown" id="breakdown"></p>
+
+        <div class="cta">
+          <a class="btn btn-primary" id="ctaTrial" href="#">Start my free 7-day missed-call text-back trial</a>
+          <a class="btn btn-secondary" id="ctaBook" href="#book">Book a free call</a>
+          <p class="cta-note">Missed-call text-back replies instantly by text when you can’t pick up — so the caller books with you instead of the next name on the list.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps" aria-label="How missed-call text-back works">
+      <article class="step">
+        <p class="step-num">01</p>
+        <h3>You miss the call</h3>
+        <p>You’re on a job, at lunch, or it’s after hours. The phone goes to voicemail.</p>
+      </article>
+      <article class="step">
+        <p class="step-num">02</p>
+        <h3>They get a text in seconds</h3>
+        <p>An instant reply goes out from your business. No waiting on a callback tomorrow.</p>
+      </article>
+      <article class="step">
+        <p class="step-num">03</p>
+        <h3>The job stays yours</h3>
+        <p>They answer the text and book — instead of scrolling to your competitor.</p>
+      </article>
+    </section>
+
+    <!--
+      PLACEHOLDER booking target: CTA.bookUrl currently points here (#book)
+      until a GoHighLevel calendar URL is set in the CTA constant at the top of this file.
+    -->
+    <aside id="book">
+      <h2>Book a free call</h2>
+      <p>Prefer to talk first? Use the trial button above to reach Donneshia Marrs at Donneshia Legacy AI, and we’ll set up a short call. A live calendar link will be connected here once it’s ready.</p>
+    </aside>
+
+    <footer>
+      <p><strong>Donneshia Legacy AI</strong> · Missed-call text-back for local businesses</p>
+      <p class="fine">This calculator is an estimate based on the numbers you enter — missed calls per week × 4.33 weeks per month (52 ÷ 12) × close rate × average job value. It is not a prediction or guarantee of your results. Your call volume, close rate, and job value will be different.</p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var WEEKS_PER_MONTH = 4.33; // 52 / 12
+      var missedEl = document.getElementById("missed");
+      var valueEl = document.getElementById("jobValue");
+      var closeEl = document.getElementById("closeRate");
+      var monthEl = document.getElementById("lostMonth");
+      var yearEl = document.getElementById("lostYear");
+      var breakdownEl = document.getElementById("breakdown");
+      var money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+      var moneyExact = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 0, maximumFractionDigits: 2 });
+      var moneyCents = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      var qty = new Intl.NumberFormat("en-US", { maximumFractionDigits: 2 });
+
+      function num(el) {
+        var n = parseFloat(el.value);
+        return isFinite(n) && n >= 0 ? n : 0;
+      }
+
+      function calcMonthly(calls, value, closePct) {
+        // Round to cents first so 4.33 × rate does not leave a float artifact
+        // (e.g. 10 × 4.33 × 0.30 × 250 === 3247.50, not 3247.499999).
+        return Math.round(calls * WEEKS_PER_MONTH * (closePct / 100) * value * 100) / 100;
+      }
+
+      function render() {
+        var calls = num(missedEl);
+        var value = num(valueEl);
+        var closePct = Math.min(num(closeEl), 100);
+        var monthly = calcMonthly(calls, value, closePct);
+        var yearly = monthly * 12;
+        monthEl.innerHTML = money.format(Math.round(monthly)) + "<em>/ month</em>";
+        yearEl.textContent = money.format(Math.round(yearly));
+        breakdownEl.innerHTML =
+          qty.format(calls) + " missed calls/week × <code>4.33</code> weeks/month × " +
+          closePct + "% close rate × " + moneyExact.format(value) +
+          " = " + moneyCents.format(monthly) + " lost per month.";
+      }
+
+      [missedEl, valueEl, closeEl].forEach(function (el) {
+        el.addEventListener("input", render);
+        el.addEventListener("change", render);
+      });
+
+      var trial = document.getElementById("ctaTrial");
+      var book = document.getElementById("ctaBook");
+      if (typeof CTA !== "undefined") {
+        trial.href = CTA.trialUrl;
+        book.href = CTA.bookUrl;
+      }
+
+      render();
+    })();
+  </script>
+</body>
+</html>
